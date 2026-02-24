@@ -11,6 +11,9 @@ _build/
 # compiled python files
 *.py[co]
 __pycache__/
+.idea/
+.vscode/
+*.log
 # setup.py egg_info
 *.egg-info
 # emacs backup files
@@ -51,3 +54,7 @@ package.json
 /man/
 /share/
 /src/
+
+# Local virtual environments
+venv311/
+.venv/
